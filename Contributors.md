@@ -4,10 +4,10 @@ Nobody can manage to handle all things by its own, right? Here you can find all 
 
 Someone gotta get its hands in the dirty.
 
-Gustavo de Rosa
+* Gustavo de Rosa
 
 ## Advisor
 
 An idea begins from somewhere. And we get inspired by that.
 
-João Paulo Papa
+* João Paulo Papa

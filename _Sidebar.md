@@ -2,7 +2,7 @@
 1. [Introduction](https://github.com/gugarosa/nalp/wiki)
 
 ## Code resources
-1. [Tutorial: Your first nalpline]()
+1. [Tutorial: Your first nalpline](https://github.com/gugarosa/nalp/wiki/Tutorial:-Your-first-nalpline)
 2. [Snippets](https://github.com/gugarosa/nalp/wiki/Snippets)
 3. [Types of Architectures](https://github.com/gugarosa/nalp/wiki/Types-of-Architectures)
 

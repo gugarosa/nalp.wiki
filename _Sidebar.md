@@ -4,7 +4,7 @@
 ## Code resources
 1. [Tutorial: Your first nalpline]()
 2. [Snippets]()
-3. [Types of Architectures]()
+3. [Types of Architectures](https://github.com/gugarosa/nalp/wiki/Types-of-Architectures)
 
 ## Integrations
 1. [Tensorflow 2.0]()

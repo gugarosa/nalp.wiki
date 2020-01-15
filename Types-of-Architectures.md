@@ -6,4 +6,4 @@
 
 ### Recurrent Neural Network (RNN)
 
-### Stacked Recurrent Neural Network (S-RNN)
+### Stacked Recurrent Neural Network (SRNN)

@@ -7,7 +7,7 @@
 3. [Types of Architectures](https://github.com/gugarosa/nalp/wiki/Types-of-Architectures)
 
 ## Integrations
-1. [Tensorflow 2.0](https://github.com/gugarosa/nalp/wiki/Tensorflow-2.0)
+1. [Tensorflow 2](https://github.com/gugarosa/nalp/wiki/Tensorflow-2)
 
 ## Other resources
 1. [Contributors](https://github.com/gugarosa/nalp/wiki/Contributors)

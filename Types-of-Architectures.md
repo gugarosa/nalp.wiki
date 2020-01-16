@@ -1,9 +1,9 @@
-### Bidirectional Long Short-Term Memory (BiLSTM)
+## Bidirectional Long Short-Term Memory (BiLSTM)
 
-### Gated Recurrent Unit (GRU)
+## Gated Recurrent Unit (GRU)
 
-### Long Short-Term Memory (LSTM)
+## Long Short-Term Memory (LSTM)
 
-### Recurrent Neural Network (RNN)
+## Recurrent Neural Network (RNN)
 
-### Stacked Recurrent Neural Network (SRNN)
+## Stacked Recurrent Neural Network (SRNN)

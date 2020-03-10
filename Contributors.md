@@ -4,4 +4,4 @@ Nobody can manage to handle all things on its own, right? Here you can find all 
 
 Someone has to get its hands in the dirt.
 
-* Gustavo de Rosa
+* Gustavo Henrique de Rosa

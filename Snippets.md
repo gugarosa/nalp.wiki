@@ -22,6 +22,8 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * encode_with_word2vec.py: How-to encode tokens with Word2vecEncoder.
 
 ## Models
+
+### Adversarial
  * train_dcgan.py: DCGAN training;
  * train_gan.py: GAN training;
  * train_gsgan.py: GSGAN training;

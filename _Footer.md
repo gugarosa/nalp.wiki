@@ -1,1 +1,1 @@
-[`nalp`](https://github.com/gugarosa/nalp)© Copyright 2020 – Licensed by [GPL-3.0](https://github.com/gugarosa/nalp/blob/master/LICENSE)
+[`nalp`](https://github.com/gugarosa/nalp)© Copyright 2021 – Licensed by [GPL-3.0](https://github.com/gugarosa/nalp/blob/master/LICENSE)

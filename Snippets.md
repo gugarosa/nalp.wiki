@@ -22,6 +22,14 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * encode_with_word2vec.py: How-to encode tokens with Word2vecEncoder.
 
 ## Models
+ * train_dcgan.py: DCGAN training;
+ * train_gan.py: GAN training;
+ * train_gsgan.py: GSGAN training;
+ * train_maligan.py: MaliGAN training;
+ * train_relgan.py: RelGAN training;
+ * train_seqgan.py: SeqGAN training;
+ * train_wgan.py: WGAN training;
+ * train_wgan_gp.py: WGAN-GP training.
 
 ## Utils
  * load_audio_data.py: How-to load audio data;

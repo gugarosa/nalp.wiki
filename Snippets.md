@@ -31,6 +31,14 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * train_wgan.py: WGAN training;
  * train_wgan_gp.py: WGAN-GP training.
 
+### Generators
+ * train_bi_lstm.py: Bidirectional LSTM training;
+ * train_gru.py: GRU training;
+ * train_lstm.py: LSTM training;
+ * train_rmc.py: RMC training;
+ * train_rnn.py: RNN training;
+ * train_stacked_rnn.py: Stacked RNN training.
+
 ## Utils
  * load_audio_data.py: How-to load audio data;
  * load_sentence_data.py: How-to load sentence-based data;

@@ -19,13 +19,9 @@ corpus = TextCorpus(from_file='data/text/chapter1_harry.txt', corpus_type='char'
 With the corpus in hands, we can now create an encoder and encode the tokens.
 
 ```Python
-# Creating an IntegerEncoder
+# Creating an IntegerEncoder, learning encoding and encoding tokens
 encoder = IntegerEncoder()
-
-# Learns the encoding based on the TextCorpus dictionary and reverse dictionary
 encoder.learn(corpus.vocab_index, corpus.index_vocab)
-
-# Applies the encoding on new data
 encoded_tokens = encoder.encode(corpus.tokens)
 ```
 
